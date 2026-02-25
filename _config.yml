@@ -1,0 +1,13 @@
+title: "Day in the Life of an Agentic Coder"
+description: "A day-by-day journal of building a real, complex feature using fully agentic coding tools."
+author: "Kamlesh Chhetty"
+baseurl: "/agentic-coder"
+url: "https://kamleshchhetty.github.io"
+theme: minima
+permalink: /:title/
+paginate: 10
+minima:
+  social_links:
+    github: kamleshchhetty
+markdown: kramdown
+highlighter: rouge
